@@ -66,6 +66,19 @@ When I'm not building games, I love prototyping new ideas and exploring design t
 
 <h2 align="left">Projects</h2>
 
+<p align="left"><b>Keep Watering (Steam PC/Mac)</b><br>
+Roles: Producer, Game Designer and Unity Game Developer<br>
+An incremental game with a cozy, hypnotic loop where every drop of water grows into something extraordinary.<br>
+Engine: Unity<br>
+<a href="https://store.steampowered.com/app/4569670/Keep_Watering/">Steam Page</a>
+</p>
+
+<div align="left">
+  <img height="200" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4569670/2189cce7f7ec6a3329ea87dd528cbeb5c0bcbe2c/ss_2189cce7f7ec6a3329ea87dd528cbeb5c0bcbe2c.1920x1080.jpg?t=1794606777" />
+</div>
+
+<hr style="margin: 30px 0;">
+
 <p align="left"><b>Cozy Garden (Steam PC)</b><br>
 Roles: Producer, Game Designer and Unity Game Developer<br>
 A cozy farming sim where players grow crops and care for creatures.<br>

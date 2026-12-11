@@ -15,6 +15,7 @@
   <li>Expert in Unity &amp; C# — gameplay/systems architecture, SOLID, modular design, finite state machines</li>
   <li>Multiplayer &amp; networking with Photon (PUN, Quantum)</li>
   <li>DevOps &amp; automation: Unity Cloud Build, Addressables, CI/CD, Node.js, AWS CLI</li>
+  <li>AI-assisted development: my own Claude Code framework of custom subagents and skills, used to ship Outbreak Z and Keep Watering</li>
   <li>Production &amp; leadership: Agile/Scrum, roadmapping, leading cross-functional teams</li>
 </ul>
 
@@ -66,10 +67,26 @@ When I'm not building games, I love prototyping new ideas and exploring design t
 
 <h2 align="left">Projects</h2>
 
+<p align="left"><b>Outbreak Z (Steam PC/Mac)</b><br>
+Roles: Producer, Game Designer and Game Developer<br>
+A post-apocalyptic party-based auto battler RPG — recruit three survivors, loot a dead city for gear, level each one down their own skill tree, and send them into the horde.<br>
+Metrics: Free demo available · Launching January 14, 2027<br>
+Engine: Godot / C#<br>
+AI Workflow: Built with my own Claude Code framework of custom subagents and skills<br>
+<a href="https://store.steampowered.com/app/4908120/Outbreak_Z/">Steam Page</a>
+</p>
+
+<div align="left">
+  <img height="200" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908120/ac19119f2c9c119dcf7a56f41c6aae87fd1298fb/ss_ac19119f2c9c119dcf7a56f41c6aae87fd1298fb.1920x1080.jpg?t=1795221077" />
+</div>
+
+<hr style="margin: 30px 0;">
+
 <p align="left"><b>Keep Watering (Steam PC/Mac)</b><br>
 Roles: Producer, Game Designer and Unity Game Developer<br>
 An incremental game with a cozy, hypnotic loop where every drop of water grows into something extraordinary.<br>
 Engine: Unity<br>
+AI Workflow: Built with my own Claude Code framework of custom subagents and skills<br>
 <a href="https://store.steampowered.com/app/4569670/Keep_Watering/">Steam Page</a>
 </p>
 

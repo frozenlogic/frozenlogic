@@ -1,4 +1,4 @@
-<h1 align="left">🎮 Senior Unity Developer | 15+ Years | Shipped 20+ Titles on Mobile, Web, Console & PC</h1>
+<h1 align="left">🎮 Senior Unity &amp; Godot Developer | 15+ Years | Shipped 20+ Titles on Mobile, Web, Console & PC</h1>
 
 ###
 

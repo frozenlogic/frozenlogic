@@ -42,10 +42,6 @@ I'm hands-on with performance optimization, CI/CD automation, and multiplayer (P
 </p>
 
 <p align="left">
-<b>Work Authorization:</b> O-1B Visa (Extraordinary Ability) — authorized to work for any U.S. employer.
-</p>
-
-<p align="left">
 When I'm not building games, I love prototyping new ideas and exploring design tools — always learning how to make player experiences more meaningful.
 </p>
 
